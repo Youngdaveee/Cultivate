@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="fixed top-0 right-0 left-0 bg-white border-b-2 border-b-gray-100">
+        <section class="max-w-300 mx-auto p-5 flex items-center justify-between">
+            <span class="text-emerald-500 font-bold text-2xl">Cultivate</span>
+
+            <nav class="hidden md:block">
+                <ul class="flex gap-6 items-center">
+                    <li><a href="./index.html"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Home</a>
+                    </li>
+                    <li><a href="./about.html"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">About
+                            Us</a></li>
+                    <li><a href="#"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Courses</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Instructors</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex gap-5">
+                    <button
+                        class="text-emerald-600 py-3 px-6 border border-emerald-500 border-solid rounded-2xl font-medium hover:bg-emerald-100 cursor-pointer">Login
+                    </button>
+                    <button
+                        class="bg-emerald-600 text-white py-3 px-6 rounded-2xl font-medium hover:bg-emerald-800 cursor-pointer">
+                        Sign Up
+                    </button>
+                </div>
+
+                <label for="menu-icon" class="md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z" />
+                    </svg>
+                </label>
+            </div>
+        </section>
+
+        <input type="checkbox" id="menu-icon" class="peer" hidden>
+        <nav class="px-5 py-2 hidden peer-checked:block">
+            <ul class="flex flex-col gap-6">
+                <li><a href="./index.html" class="text-lg hover:text-emerald-500">Home</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">About Us</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">Courses</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">Instructors</a></li>
+            </ul>
+
+            <div class="flex flex-col gap-5">
+                <button
+                    class="text-emerald-600 py-3 px-6 border border-emerald-500 border-solid rounded-2xl font-medium hover:bg-emerald-100 cursor-pointer">Login
+                </button>
+                <button
+                    class="bg-emerald-600 text-white py-3 px-6 rounded-2xl font-medium hover:bg-emerald-800 cursor-pointer">
+                    Sign Up
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="mt-40">
+        <div class="max-w-300 mx-auto">
+            <div class="flex flex-col items-center">
+                <div class="text-center flex flex-col gap-3">
+                    <h3 class="text-4xl font-bold">About Us</h3>
+                    <p class="text-2xl font-semibold text-[#17a174]">Empowering students since 2024</p>
+                </div>
+
+                <p class="text-xl md:w-207.5 mt-13 text-[#4f5563] w-full p-5 md:p-0">Welcome to <span
+                        class="font-bold text-[#364153]">Cultivate.</span> We are a team of dedicated educators
+                    committed to making high-quality tutoring accessible to everyone.
+                    Our platform connects students with the world's best instructors in a virtual environment designed
+                    for growth.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class=" max-w-300 mx-auto md:px-40 flex flex-col w-full md:flex-row gap-10 mt-17 p-5">
+            <div
+                class=" text-[#4f5563] border border-gray-100 rounded-[15px] shadow-sm p-7 border-l-4 border-l-[#00bd7e]">
+                <h2 class="text-2xl font-bold text-black">Our Mission</h2>
+                <p class="text-xl mt-2 md:w-95 w-full">To provide personalized coaching that builds confidence, masters complex
+                    subjects, and delivers measurable results for every student.
+                </p>
+            </div>
+
+            <div
+                class="text-[#4f5563] border border-gray-100 rounded-[15px] shadow-sm p-7 border-l-4 border-l-[#00bd7e]">
+                <h2 class="text-2xl font-bold text-black">Our Vision</h2>
+                <p class="text-xl mt-2 md:w-95 w-full">To create a global community where knowledge is shared freely and every
+                    learner has the tools to reach their full potential.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div>
+        <div class="max-w-300 mx-auto mt-17 md:pl-40 mb-10 p-5">
+            <h1 class="text-2xl font-bold">Why Choose Us?</h1>
+
+            <ul class=" text-[20px] mt-7 flex flex-col gap-4 text-[#4f5563] list-disc pl-5">
+                <li><span class="font-bold">Expert Tutors:</span> Hand-picked instructors with proven track records.
+                </li>
+                <li><span class="font-bold">Flexible Learning:</span> Study from anywhere, at any time that suits you.
+                </li>
+                <li><span class="font-bold">Interactive Tools:</span> Modern technology to make online learning feel
+                    personal.</li>
+                <li><span class="font-bold">Affordable Rates:</span> Quality education shouldn't break the bank.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="border-t-2 border-gray-100">
+        <section class="max-w-300 mx-auto px-5">
+            <div class=" flex flex-col text-center md:flex-row justify-between">
+                <div class="flex flex-col gap-2 pt-5 md:py-10">
+                    <h2 class="text-[25px] font-black text-[#00bc7d]">Cultivate</h2>
+                    <p class="text-[#45556c] text-[15px]">Empowering students through personalized coaching.</p>
+                </div>
+
+                <nav>
+                    <ul class="flex gap-6 pt-12.5">
+                        <li><a href="#" class="hover:text-[#00bc7d]">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-[#00bc7d]">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-[#00bc7d]">Contact Us</a></li>
+                    </ul>
+                </nav>
+
+                <span class="text-[15px] text-[#90a1b9] pt-12.5 mb-15">© 2024 Cultivate. All rights reserved.</span>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

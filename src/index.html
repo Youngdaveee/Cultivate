@@ -1,0 +1,210 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="fixed top-0 right-0 left-0 bg-white border-b-2 border-gray-100">
+        <section class="max-w-300 mx-auto p-5 flex items-center justify-between">
+            <span class="text-emerald-500 font-bold text-2xl">Cultivate</span>
+
+            <nav class="hidden md:block">
+                <ul class="flex gap-6 items-center">
+                    <li><a href="./index.html"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Home</a>
+                    </li>
+                    <li><a href="./about.html"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">About
+                            Us</a></li>
+                    <li><a href="#"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Courses</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-lg hover:text-emerald-500 hover:border-b border-emerald-500 border-solid pb-1">Instructors</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex gap-5">
+                    <button
+                        class="text-emerald-600 py-3 px-6 border border-emerald-500 border-solid rounded-2xl font-medium hover:bg-emerald-100 cursor-pointer">Login
+                    </button>
+                    <button
+                        class="bg-emerald-600 text-white py-3 px-6 rounded-2xl font-medium hover:bg-emerald-800 cursor-pointer">
+                        Sign Up
+                    </button>
+                </div>
+
+                <label for="menu-icon" class="md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z" />
+                    </svg>
+                </label>
+            </div>
+        </section>
+
+        <input type="checkbox" id="menu-icon" class="peer" hidden>
+        <nav class="px-5 py-2 hidden peer-checked:block">
+            <ul class="flex flex-col gap-6">
+                <li><a href="#" class="text-lg hover:text-emerald-500">Home</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">About Us</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">Courses</a></li>
+                <li><a href="#" class="text-lg hover:text-emerald-500">Instructors</a></li>
+            </ul>
+
+            <div class="flex flex-col gap-5">
+                <button
+                    class="text-emerald-600 py-3 px-6 border border-emerald-500 border-solid rounded-2xl font-medium hover:bg-emerald-100 cursor-pointer">Login
+                </button>
+                <button
+                    class="bg-emerald-600 text-white py-3 px-6 rounded-2xl font-medium hover:bg-emerald-800 cursor-pointer">
+                    Sign Up
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section
+        class="bg-[url(./image/herocultivateImg.jpg)] min-h-[85vh] bg-no-repeat bg-cover bg-center bg-black/80 bg-blend-overlay flex flex-col items-center justify-center gap-5 text-center">
+        <span class="text-emerald-500 font-semibold text-xl uppercase">Master Your Craft</span>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-white w-full md:w-[80%] lg:w-[60%]">Learn from the
+            World's <span class="text-emerald-500">Best Instructors</span></h1>
+        <p class="text-2xl w-full md:w-[80%] lg:w-[60%] text-gray-200">Experience world-class coaching from the comfort
+            of your home. Join 15,000+ students growing their skills today.</p>
+
+        <div class="flex flex-col md:flex-row gap-5 w-full md:w-fit">
+            <button
+                class="rounded-full py-3 px-6 text-white bg-emerald-500 font-semibold text-[18px] cursor-pointer hover:bg-emerald-700 hover:scale-105 transition-all duration-300 ease">Explore
+                Courses
+            </button>
+            <button
+                class="rounded-full py-3 px-6 text-white bg-gray-400/85 border border-white font-semibold text-[18px] cursor-pointer hover:bg-gray-600/90">Instructors
+            </button>
+        </div>
+    </section>
+
+    <section>
+        <div class="flex flex-col max-w-300 mx-auto gap-20 p-5 mt-17.5 md:flex-col lg:flex-row">
+            <div class="flex flex-col gap-3.25 w-full">
+                <span class="text-[15px] font-bold text-[#00bc8e]">ABOUT CULTIVATE</span>
+                <h3 class="text-4xl font-bold">Dedicated to your academic <span
+                        class="text-[#00bc8e]">excellence.</span></h3>
+                <p class=" text-[20px] text-[#51556c] mt-2.5">At Cultivate, we believe that every student has the
+                    potential to
+                    master any subject. Our mission is to provide personalized,
+                    high-quality coaching in Maths, English, and French that builds
+                    confidence and delivers real results.
+                </p>
+                <button
+                    class="bg-[#00bc8e] py-3 font-bold px-6 text-white text-[17px] rounded-lg w-fit mt-2.5 cursor-pointer hover:bg-[#35cea8] transition-all duration-500">Read
+                    More</button>
+            </div>
+
+            <div class="w-full">
+                <img src="./Image/cultivate.jpg" alt="cultivate"
+                    class=" h-60 rounded-[15px] hover:scale-103 transition-all duration-500 ease w-full md:h-90">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="max-w-300 mx-auto  mt-20 p-5 md:mt-35">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold">Our Main Subjects</h2>
+                <p class="text-[17px] text-[#627692] mt-2">Choose a subject to start learning today</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-8 mt-15 md:grid-cols-2 lg:grid-cols-3">
+                <div
+                    class="text-center flex flex-col gap-2 border: border border-[#e2e8f0] border-solid p-7 rounded-[13px] hover:border-[#00bc8e]">
+                    <h2 class="text-xl font-bold">Mathematics</h2>
+                    <p class="mb-4 text-[18px]">From basic arithmetic to advanced algebra.</p>
+                    <a href="" class="text-[17px] font-bold text-[#009966]">Learn More →</a>
+                </div>
+
+                <div
+                    class="text-center flex flex-col gap-2  border: border border-[#e2e8f0] border-solid p-7 rounded-[13px] hover:border-[#00bc8e]">
+                    <h2 class="text-xl font-bold">English</h2>
+                    <p class="mb-4 text-[18px]">Master grammar, writing, and literature.</p>
+                    <a href="" class="text-[17px] font-bold text-[#009966]">Learn More →</a>
+                </div>
+
+                <div
+                    class="text-center flex flex-col gap-2 border: border border-[#e2e8f0] border-solid p-7 rounded-[13px] hover:border-[#00bc8e]">
+                    <h2 class="text-xl font-bold">French</h2>
+                    <p class="mb-4 text-[18px]">Speak and write French with confidence.</p>
+                    <a href="" class="text-[17px] font-bold text-[#009966]">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#f8fafc] shadow-4xl mt-10 md:h-165.5">
+        <div class="max-w-300 mx-auto">
+            <div class="text-center flex flex-col gap-2.5">
+                <span class="font-bold text-[#00bc7d] mt-20">EXPERT TUTORS</span>
+                <h2 class="text-4xl font-bold">Meet Our Instructors</h2>
+                <p class="text-[17px] text-[#627895]">Learn from certified professionals who are passionate about teaching and student success.</p>
+            </div>
+            
+            <div class=" grid grid-cols-1 p-5 md:grid-cols-2 lg:grid-cols-4 mt-12.5 gap-5 justify-center"> 
+                <div class=" bg-white rounded-2xl shadow-sm p-7 flex flex-col items-center">
+                    <img src="./image/sarah.jpg" alt="sarah" class="w-28 h-28 rounded-[150px]">
+                    <h2 class="text-xl font-bold pt-5">Sarah Johnson</h2>
+                    <span class="font-semibold text-[#009966]">Mathematics Lead</span>
+                    <p class="text-[#45556c] py-2 px-2 text-center w-62.5">Specializes in making complex calculus and algebra easy to understand for everyone.</p>
+                </div>
+
+                <div class=" bg-white rounded-2xl shadow-sm p-7 flex flex-col items-center">
+                    <img src="./image/David.jpg" alt="david" class="w-28 h-28 rounded-[150px]">
+                    <h2 class="text-xl font-bold pt-5">David Chen</h2>
+                    <span class="font-semibold text-[#009966]">English Specialist</span>
+                    <p class="text-[#45556c] py-2 px-2 text-center w-62.5">Expert in literature and creative writing with over 10 years of classroom experience.</p>
+                </div>
+
+                <div class=" bg-white rounded-2xl shadow-sm p-7 flex flex-col items-center">
+                    <img src="./image/Elena.jpg" alt="Elena" class="w-28 h-28 rounded-[150px]">
+                    <h2 class="text-xl font-bold pt-5">Elena Rossi</h2>
+                    <span  class="font-semibold text-[#009966]">French Instructor</span>
+                    <p class="text-[#45556c] py-2 px-2 text-center w-62.5">Native speaker focused on conversational fluency and perfect grammar for all levels.</p>
+                </div>
+
+                <div class=" bg-white rounded-2xl shadow-sm p-7 flex flex-col items-center">
+                    <img src="./image/Marcus.jpg" alt="Marcus" class="w-28 h-28 rounded-[150px]">
+                    <h2 class="text-xl font-bold pt-5">Marcus Thorne</h2>
+                    <span  class="font-semibold text-[#009966]">Academic Coach</span>
+                    <p class="text-[#45556c] py-2 px-2 text-center w-62.5 mt-">Helps students develop effective study habits and master fundamental school subjects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer class="border-t-2 border-gray-100">
+        <section class="max-w-300 mx-auto px-5">
+            <div class=" flex flex-col text-center md:flex-row justify-between">
+                <div class="flex flex-col gap-2 pt-5 md:py-10">
+                    <h2 class="text-[25px] font-black text-[#00bc7d]">Cultivate</h2>
+                    <p class="text-[#45556c] text-[15px]">Empowering students through personalized coaching.</p>
+                </div>
+
+                <nav>
+                    <ul class="flex gap-6 pt-12.5">
+                        <li><a href="#" class="hover:text-[#00bc7d]">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-[#00bc7d]">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-[#00bc7d]">Contact Us</a></li>
+                    </ul>
+                </nav>
+
+                <span class="text-[15px] text-[#90a1b9] pt-12.5 mb-15">© 2024 Cultivate. All rights reserved.</span>
+            </div>
+        </section>
+    </footer>
+    
+</body>
+
+</html>
